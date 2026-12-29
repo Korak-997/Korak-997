@@ -1,5 +1,15 @@
 # README rewrite: changelog
 
+## 2026-12-29: portfolio style
+
+- Banner, headings, cards, chips, and buttons redrawn in the style of korak-kurani.com: its colours,
+  Bricolage Grotesque, Inter, JetBrains Mono, hero headline, skills radar, and status badges. All text in
+  the SVGs is outlined, so no font has to load. Phones and wide screens get their own versions.
+- Case studies and open source are linked cards with the same wording as before.
+- New "Two kinds of work" section replaces the Nishan paragraph. Morika is no longer mentioned.
+- Writing shows the three newest posts on the site, with their current titles.
+- shields.io badges and the old banner and divider files are gone.
+
 ## 2026-10-26: evidence update
 
 - Heading now carries the current title; the summary covers real-time AI, TypeScript and Nuxt,

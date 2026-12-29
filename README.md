@@ -1,46 +1,37 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Korak Kurani. Team Lead and Senior Fullstack Developer. Oracom Intelligence, Nishan Systems, Berlin." width="100%">
-</picture>
-
-## Team Lead & Senior Fullstack Developer at Oracom Intelligence · Founder of Nishan Systems
+<a href="https://www.korak-kurani.com/"><picture><source media="(max-width: 767px)" srcset="assets/banner-phone.svg"><img src="assets/banner.svg" alt="Korak Kurani. I build things the internet deserves. Team Lead and Senior Fullstack Developer, Berlin."></picture></a>
 
 I work on real-time AI conversations and the platform behind them in TypeScript and Nuxt, with a focus on platform engineering: shared tooling, observability, and integrations.
-I lead Oracom's IT team of five team members and still write production code. Based in Berlin.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3f3f46?style=flat-square&logo=typescript&logoColor=white) ![Nuxt](https://img.shields.io/badge/Nuxt-3f3f46?style=flat-square&logo=nuxt&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-3f3f46?style=flat-square&logo=nestjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3f3f46?style=flat-square&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-3f3f46?style=flat-square&logo=amazonwebservices&logoColor=white) ![AI](https://img.shields.io/badge/AI-3f3f46?style=flat-square)
+<picture><source media="(max-width: 767px)" srcset="assets/stack-phone.svg"><img src="assets/stack.svg" alt="Core stack: TypeScript, Nuxt, NestJS, PostgreSQL, AWS, AI"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img src="assets/divider-light.svg" alt="" width="100%">
-</picture>
+<a href="https://www.korak-kurani.com/work/"><img src="assets/button-website.svg" height="52" alt="See my work on korak-kurani.com"></a>
+<a href="https://linkedin.com/in/korak-kurani-94351b235"><img src="assets/button-linkedin.svg" height="52" alt="Korak Kurani on LinkedIn"></a>
 
-## Case studies
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-tracks-dark.svg"><img src="assets/heading-tracks-light.svg" alt="Two kinds of work"></picture></h3>
 
-Each one says what I built, led, or designed, and where the claim stops.
+<a href="https://www.korak-kurani.com/work/#track-oracom"><picture><source media="(max-width: 767px)" srcset="assets/card-oracom-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-oracom-wide.svg"><img src="assets/card-oracom.svg" alt="Lead: Oracom Intelligence. Team Lead and Senior Fullstack Developer. I lead an IT team of five team members and still write production code. See the Oracom work."></picture></a>
+<a href="https://github.com/Nishan-Systems"><picture><source media="(max-width: 767px)" srcset="assets/card-nishan-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-nishan-wide.svg"><img src="assets/card-nishan.svg" alt="Founder: Nishan Systems. Serves small businesses that need their software, brand, and market presence to work together. See Nishan on GitHub."></picture></a>
 
-- **[Oracom AI platform](https://www.korak-kurani.com/work/oracom-ai-platform/).** Technical direction since the first stack decisions, team leadership, and hands-on engineering.
-- **[Real-time AI conversations](https://www.korak-kurani.com/work/realtime-ai-conversations/).** Tracking, cancelling, and cleaning up overlapping generations, and WebSocket connection handling in an avatar app.
-- **[Shared tooling and observability](https://www.korak-kurani.com/work/platform-tooling/).** A generated API client shared by several services, and structured logging followed by OpenTelemetry tracing.
-- **[Mail automation](https://www.korak-kurani.com/work/mail-automation/).** From incoming mail to templated delivery, including a sending function on AWS Lambda.
-- **[All work](https://www.korak-kurani.com/work/)**, including the RAG pipeline I designed and coached a teammate to build, and the infrastructure rebuild in progress.
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-work-dark.svg"><img src="assets/heading-work-light.svg" alt="Work, not adjectives"></picture></h3>
 
-## Open source
+Each case study says what I built, led, or designed, and where the claim stops.
 
-- **[agemon](https://github.com/Korak-997/agemon)** bootstraps an AI coding-agent environment in a repository and cleanly reverses it. TypeScript, MIT, tested, with a dry-run mode. Ubuntu only today.
-- **[qrgen](https://github.com/Korak-997/qrgen)** is a free, ad-free QR code generator built with Vue.
+<a href="https://www.korak-kurani.com/work/oracom-ai-platform/"><picture><source media="(max-width: 767px)" srcset="assets/card-platform-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-platform-wide.svg"><img src="assets/card-platform.svg" alt="Led: Oracom AI platform. Technical direction since the first stack decisions, team leadership, and hands-on engineering. Read the case study."></picture></a>
+<a href="https://www.korak-kurani.com/work/realtime-ai-conversations/"><picture><source media="(max-width: 767px)" srcset="assets/card-realtime-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-realtime-wide.svg"><img src="assets/card-realtime.svg" alt="Built: real-time AI conversations. Tracking, cancelling, and cleaning up overlapping generations, and WebSocket connection handling in an avatar app. Read the case study."></picture></a>
+<a href="https://www.korak-kurani.com/work/platform-tooling/"><picture><source media="(max-width: 767px)" srcset="assets/card-tooling-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-tooling-wide.svg"><img src="assets/card-tooling.svg" alt="Built: shared tooling and observability. A generated API client shared by several services, and structured logging followed by OpenTelemetry tracing. Read the case study."></picture></a>
+<a href="https://www.korak-kurani.com/work/mail-automation/"><picture><source media="(max-width: 767px)" srcset="assets/card-mail-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-mail-wide.svg"><img src="assets/card-mail.svg" alt="Built: mail automation. From incoming mail to templated delivery, including a sending function on AWS Lambda. Read the case study."></picture></a>
 
-## Nishan Systems
+**[All work](https://www.korak-kurani.com/work/)**, including the RAG pipeline I designed and coached a teammate to build, and the infrastructure rebuild in progress.
 
-A Berlin studio for software, brand, and marketing, founded in September 2026. Morika, a digital loyalty stamp-card product for local merchants in DACH, is in development. [nishansystems.de](https://nishansystems.de)
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-oss-dark.svg"><img src="assets/heading-oss-light.svg" alt="Open source: the code is the proof"></picture></h3>
 
-## Writing
+<a href="https://github.com/Korak-997/agemon"><picture><source media="(max-width: 767px)" srcset="assets/card-agemon-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-agemon-wide.svg"><img src="assets/card-agemon.svg" alt="agemon bootstraps an AI coding-agent environment in a repository and cleanly reverses it. TypeScript, MIT, tested, with a dry-run mode. Ubuntu only today. View on GitHub."></picture></a>
+<a href="https://github.com/Korak-997/qrgen"><picture><source media="(max-width: 767px)" srcset="assets/card-qrgen-phone.svg"><source media="(min-width: 1280px)" srcset="assets/card-qrgen-wide.svg"><img src="assets/card-qrgen.svg" alt="qrgen is a free, ad-free QR code generator built with Vue. View on GitHub."></picture></a>
 
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-writing-dark.svg"><img src="assets/heading-writing-light.svg" alt="Latest writing"></picture></h3>
+
+- [Nishan: Why I Started a Studio Beside a Team Lead Job (And What Beavers Have to Do With It)](https://www.korak-kurani.com/writing/nishan-why-i-started-a-studio-beside-a-team-lead-job-and-what-beavers-have-to-do-with-it/)
 - [Building an AI-Powered Second Brain: Obsidian + Syncthing + Tailscale + Ollama](https://www.korak-kurani.com/writing/building-an-ai-powered-second-brain-obsidian-syncthing-tailscale-ollama/)
-- [The Invisible Burn: Why Developer Experience Is Your Biggest Hidden Asset](https://www.korak-kurani.com/writing/the-invisible-burn-why-developer-experience-is-your-biggest-hidden-asset/)
-- [The Three-Layer Fortress: Private Cloud with Coolify, Directus and Cloudflare](https://www.korak-kurani.com/writing/the-three-layer-fortress-building-a-private-cloud-with-coolify-directus-and-cloudflare/)
+- [The Invisible Burn: The Hidden Energy Developers Use (And Why DX is Not Optional)](https://www.korak-kurani.com/writing/the-invisible-burn-why-developer-experience-is-your-biggest-hidden-asset/)
 
-## Connect
-
-- Website: [korak-kurani.com](https://www.korak-kurani.com)
-- LinkedIn: [Korak Kurani](https://linkedin.com/in/korak-kurani-94351b235)
+**[All posts](https://www.korak-kurani.com/writing/)** · [korak-kurani.com](https://www.korak-kurani.com/) · [LinkedIn](https://linkedin.com/in/korak-kurani-94351b235)
